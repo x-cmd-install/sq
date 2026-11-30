@@ -14,13 +14,13 @@ x install sq
 
 ## Code insight
 
-Total: **2,002,963** lines of code across **933** files in the top 5 languages.
+Total: **2,005,040** lines of code across **935** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 1,349,380 | 0 | 0 | 16 |
 | Sql | 464,097 | 494 | 262 | 26 |
-| Go | 173,183 | 34,358 | 31,300 | 795 |
+| Go | 175,223 | 34,788 | 31,575 | 797 |
 | Html | 3,609 | 61 | 124 | 70 |
 | Sass | 3,067 | 389 | 670 | 26 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.55.0` (2026-09-10)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-11-30
 - **Assets in release**: 14
 
 ## Popularity
 
-- **Stars**: 2,575 · **Forks**: 47 · **Open issues**: 335 · **Contributors**: 17
+- **Stars**: 2,575 · **Forks**: 48 · **Open issues**: 343 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 848 · **Open PRs**: 24 · **Closed issues**: 248 · **Open issues**: 87 · **Commits**: 1812
+- **Releases**: 91 · **Merged PRs**: 862 · **Open PRs**: 10 · **Closed issues**: 255 · **Open issues**: 88 · **Commits**: 1826
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 52 | 16 | 2 | 11 | 53 |
-| last60d | 2026-09-30 | 0 | 99 | 17 | 6 | 23 | 110 |
-| 90d | 2026-08-31 | 1 | 179 | 20 | 28 | 32 | 207 |
-| last180d | 2026-06-02 | 3 | 426 | 23 | 109 | 62 | 514 |
-| 360d | 2025-12-04 | 13 | 559 | 24 | 145 | 77 | 1074 |
-| last720d | 2024-12-09 | 14 | 564 | 24 | 149 | 77 | 1153 |
+| 30d | 2026-10-31 | 0 | 56 | 2 | 7 | 14 | 67 |
+| last60d | 2026-10-01 | 0 | 113 | 3 | 12 | 25 | 124 |
+| 90d | 2026-09-01 | 1 | 193 | 6 | 34 | 34 | 221 |
+| last180d | 2026-06-03 | 3 | 438 | 9 | 115 | 63 | 528 |
+| 360d | 2025-12-05 | 13 | 573 | 10 | 152 | 78 | 1088 |
+| last720d | 2024-12-10 | 14 | 578 | 10 | 156 | 78 | 1167 |
 
 ## Release assets
 
@@ -84,6 +84,17 @@ Lowest-scoring checks:
 | [sq_0.55.0_linux_arm64.pkg.tar.zst](https://github.com/neilotoole/sq/releases/download/v0.55.0/sq_0.55.0_linux_arm64.pkg.tar.zst) | 34.4 MiB | `native/linux/arm64` |
 | [sq_0.55.0_linux_arm64.rpm](https://github.com/neilotoole/sq/releases/download/v0.55.0/sq_0.55.0_linux_arm64.rpm) | 37.8 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **28** distros on [repology.org](https://repology.org/project/sq). **11** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.55.0` | ✅ latest |
+| Nix unstable | `0.55.0` | ✅ latest |
+| Void | `0.48.5` | ⚠️ outdated |
+| Alpine edge | `0.55.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for sq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +104,4 @@ Install metadata for sq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:51:59Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:51:11Z._
