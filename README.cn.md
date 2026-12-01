@@ -24,16 +24,6 @@ x install sq
 | Html | 3,609 | 61 | 124 | 70 |
 | Sass | 3,067 | 389 | 670 | 26 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **6.2 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 0/5 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (2/10) — badge detected: InProgress
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/neilotoole/sq>
@@ -48,22 +38,22 @@ x install sq
 
 ## 流行度
 
-- **Star**: 2,575 · **Fork**: 48 · **开放 issue**: 343 · **贡献者**: 18
+- **Star**: 2,575 · **Fork**: 49 · **开放 issue**: 343 · **贡献者**: 18
 
 ## 累计统计
 
-- **发布数**: 91 · **已合并 PR**: 862 · **开放 PR**: 10 · **已关闭 issue**: 255 · **开放 issue**: 88 · **提交数**: 1826
+- **发布数**: 91 · **已合并 PR**: 862 · **开放 PR**: 11 · **已关闭 issue**: 255 · **开放 issue**: 88 · **提交数**: 1826
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 56 | 2 | 7 | 14 | 67 |
-| last60d | 2026-10-01 | 0 | 113 | 3 | 12 | 25 | 124 |
-| 90d | 2026-09-01 | 1 | 193 | 6 | 34 | 34 | 221 |
-| last180d | 2026-06-03 | 3 | 438 | 9 | 115 | 63 | 528 |
-| 360d | 2025-12-05 | 13 | 573 | 10 | 152 | 78 | 1088 |
-| last720d | 2024-12-10 | 14 | 578 | 10 | 156 | 78 | 1167 |
+| 30d | 2026-11-01 | 0 | 56 | 3 | 7 | 14 | 67 |
+| last60d | 2026-10-02 | 0 | 113 | 4 | 12 | 25 | 124 |
+| 90d | 2026-09-02 | 1 | 193 | 7 | 34 | 34 | 221 |
+| last180d | 2026-06-04 | 3 | 438 | 10 | 115 | 63 | 528 |
+| 360d | 2025-12-06 | 13 | 573 | 11 | 152 | 78 | 1088 |
+| last720d | 2024-12-11 | 14 | 578 | 11 | 156 | 78 | 1167 |
 
 ## Release 资产
 
@@ -84,17 +74,6 @@ x install sq
 | [sq_0.55.0_linux_arm64.pkg.tar.zst](https://github.com/neilotoole/sq/releases/download/v0.55.0/sq_0.55.0_linux_arm64.pkg.tar.zst) | 34.4 MiB | `native/linux/arm64` |
 | [sq_0.55.0_linux_arm64.rpm](https://github.com/neilotoole/sq/releases/download/v0.55.0/sq_0.55.0_linux_arm64.rpm) | 37.8 MiB | `native/linux/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/sq) 上共有 **28** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**17** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Homebrew | `0.55.0` | ✅ latest |
-| Nix unstable | `0.55.0` | ✅ latest |
-| Void | `0.48.5` | ⚠️ outdated |
-| Alpine edge | `0.55.0` | ✅ latest |
-
 ## 改进这些数据
 
 sq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `sq` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -104,4 +83,4 @@ sq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:51:12Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:34:33Z._

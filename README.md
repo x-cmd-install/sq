@@ -24,16 +24,6 @@ Total: **2,005,040** lines of code across **935** files in the top 5 languages.
 | Html | 3,609 | 61 | 124 | 70 |
 | Sass | 3,067 | 389 | 670 | 26 |
 
-## OpenSSF Scorecard
-
-Overall score: **6.2 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/5 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **CII-Best-Practices** (2/10) — badge detected: InProgress
-
 ## Source
 
 - **Upstream**: <https://github.com/neilotoole/sq>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,575 · **Forks**: 48 · **Open issues**: 343 · **Contributors**: 18
+- **Stars**: 2,575 · **Forks**: 49 · **Open issues**: 343 · **Contributors**: 18
 
 ## Totals (cumulative)
 
-- **Releases**: 91 · **Merged PRs**: 862 · **Open PRs**: 10 · **Closed issues**: 255 · **Open issues**: 88 · **Commits**: 1826
+- **Releases**: 91 · **Merged PRs**: 862 · **Open PRs**: 11 · **Closed issues**: 255 · **Open issues**: 88 · **Commits**: 1826
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 56 | 2 | 7 | 14 | 67 |
-| last60d | 2026-10-01 | 0 | 113 | 3 | 12 | 25 | 124 |
-| 90d | 2026-09-01 | 1 | 193 | 6 | 34 | 34 | 221 |
-| last180d | 2026-06-03 | 3 | 438 | 9 | 115 | 63 | 528 |
-| 360d | 2025-12-05 | 13 | 573 | 10 | 152 | 78 | 1088 |
-| last720d | 2024-12-10 | 14 | 578 | 10 | 156 | 78 | 1167 |
+| 30d | 2026-11-01 | 0 | 56 | 3 | 7 | 14 | 67 |
+| last60d | 2026-10-02 | 0 | 113 | 4 | 12 | 25 | 124 |
+| 90d | 2026-09-02 | 1 | 193 | 7 | 34 | 34 | 221 |
+| last180d | 2026-06-04 | 3 | 438 | 10 | 115 | 63 | 528 |
+| 360d | 2025-12-06 | 13 | 573 | 11 | 152 | 78 | 1088 |
+| last720d | 2024-12-11 | 14 | 578 | 11 | 156 | 78 | 1167 |
 
 ## Release assets
 
@@ -84,17 +74,6 @@ Lowest-scoring checks:
 | [sq_0.55.0_linux_arm64.pkg.tar.zst](https://github.com/neilotoole/sq/releases/download/v0.55.0/sq_0.55.0_linux_arm64.pkg.tar.zst) | 34.4 MiB | `native/linux/arm64` |
 | [sq_0.55.0_linux_arm64.rpm](https://github.com/neilotoole/sq/releases/download/v0.55.0/sq_0.55.0_linux_arm64.rpm) | 37.8 MiB | `native/linux/arm64` |
 
-## Distribution status
-
-Reported by **28** distros on [repology.org](https://repology.org/project/sq). **11** are ✅ on the latest upstream release, **17** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.55.0` | ✅ latest |
-| Nix unstable | `0.55.0` | ✅ latest |
-| Void | `0.48.5` | ⚠️ outdated |
-| Alpine edge | `0.55.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for sq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +83,4 @@ Install metadata for sq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:51:11Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:34:32Z._
