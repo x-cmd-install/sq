@@ -14,13 +14,13 @@ x install sq
 
 ## Code insight
 
-Total: **2,011,224** lines of code across **962** files in the top 5 languages.
+Total: **2,015,862** lines of code across **983** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 1,349,380 | 0 | 0 | 16 |
 | Sql | 464,097 | 494 | 262 | 26 |
-| Go | 179,346 | 36,001 | 32,039 | 808 |
+| Go | 183,961 | 37,104 | 32,723 | 829 |
 | Html | 3,609 | 61 | 124 | 70 |
 | Sh | 3,517 | 870 | 536 | 42 |
 
@@ -33,27 +33,27 @@ Total: **2,011,224** lines of code across **962** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.56.0` (2026-12-02)
-- **Last commit**: 2026-12-03
+- **Last commit**: 2026-12-05
 - **Assets in release**: 15
 
 ## Popularity
 
-- **Stars**: 2,579 · **Forks**: 49 · **Open issues**: 370 · **Contributors**: 22
+- **Stars**: 2,579 · **Forks**: 49 · **Open issues**: 389 · **Contributors**: 22
 
 ## Totals (cumulative)
 
-- **Releases**: 92 · **Merged PRs**: 895 · **Open PRs**: 9 · **Closed issues**: 279 · **Open issues**: 91 · **Commits**: 1861
+- **Releases**: 92 · **Merged PRs**: 904 · **Open PRs**: 14 · **Closed issues**: 286 · **Open issues**: 103 · **Commits**: 1871
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 85 | 5 | 21 | 26 | 102 |
-| last60d | 2026-10-05 | 1 | 132 | 6 | 26 | 38 | 159 |
-| 90d | 2026-09-05 | 2 | 214 | 7 | 51 | 44 | 256 |
-| last180d | 2026-06-07 | 4 | 462 | 7 | 126 | 62 | 563 |
-| 360d | 2025-12-09 | 14 | 606 | 9 | 175 | 82 | 1123 |
-| last720d | 2024-12-14 | 15 | 611 | 9 | 179 | 82 | 1202 |
+| 30d | 2026-11-05 | 1 | 94 | 10 | 28 | 38 | 113 |
+| last60d | 2026-10-06 | 1 | 141 | 11 | 33 | 50 | 170 |
+| 90d | 2026-09-06 | 2 | 223 | 12 | 58 | 56 | 267 |
+| last180d | 2026-06-08 | 4 | 470 | 12 | 133 | 74 | 574 |
+| 360d | 2025-12-10 | 14 | 615 | 14 | 182 | 94 | 1134 |
+| last720d | 2024-12-15 | 15 | 620 | 14 | 186 | 94 | 1213 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for sq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:29:34Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:16:38Z._
