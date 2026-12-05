@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 4168236,
       "digest": "sha256:5eb75156869d2e4b57168ac1ad380e5389d3197fb5d8aeaa0b972eee42e26db8",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-02T08:35:45Z",
       "updated_at": "2026-12-02T08:35:45Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.56.0/sq-0.56.0-docker-image.spdx.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 47094271,
       "digest": "sha256:d0fce0a2de2148bed16d9b82cb23b100ed6d36fb8ccb2d46629d9b8889df31b8",
-      "download_count": 69,
+      "download_count": 88,
       "created_at": "2026-12-02T08:24:13Z",
       "updated_at": "2026-12-02T08:24:15Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.56.0/sq-0.56.0-linux-amd64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 40912586,
       "digest": "sha256:6404f145f71c06bf00cb861b82ab66c5ec6b1a4cf26631460c8caa0bda7717ee",
-      "download_count": 8,
+      "download_count": 14,
       "created_at": "2026-12-02T08:24:16Z",
       "updated_at": "2026-12-02T08:24:19Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.56.0/sq-0.56.0-macos-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 44553145,
       "digest": "sha256:344250d6224d72599b3a8cd3c25c04136822ba5ea2bf1f9608525f03ee9f07db",
-      "download_count": 65,
+      "download_count": 77,
       "created_at": "2026-12-02T08:24:13Z",
       "updated_at": "2026-12-02T08:24:15Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.56.0/sq-0.56.0-windows-amd64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 47049832,
       "digest": "sha256:2abdae3e5f6ec2aa185c1995e5961e8c22041fb3949820dd66548fd58aa3c7aa",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-02T08:24:23Z",
       "updated_at": "2026-12-02T08:24:25Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.56.0/sq_0.56.0_linux_amd64.deb"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 42743031,
       "digest": "sha256:d878cf6154c55d46a4153ebff272dadec1f1279f64ba279bde5151e59caa5f03",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-02T08:24:20Z",
       "updated_at": "2026-12-02T08:24:22Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.56.0/sq_0.56.0_linux_amd64.pkg.tar.zst"
