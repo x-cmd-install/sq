@@ -14,13 +14,13 @@ x install sq
 
 ## Code insight
 
-Total: **2,089,707** lines of code across **1064** files in the top 5 languages.
+Total: **2,090,086** lines of code across **1066** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Json | 1,353,840 | 0 | 0 | 19 |
 | Sql | 511,697 | 545 | 319 | 30 |
-| Go | 204,953 | 42,160 | 35,186 | 899 |
+| Go | 205,332 | 42,247 | 35,235 | 901 |
 | Sh | 4,299 | 1,067 | 606 | 46 |
 | Html | 3,609 | 61 | 124 | 70 |
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,584 · **Forks**: 66 · **Open issues**: 531 · **Contributors**: 28
+- **Stars**: 2,584 · **Forks**: 67 · **Open issues**: 542 · **Contributors**: 28
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 970 · **Open PRs**: 22 · **Closed issues**: 337 · **Open issues**: 194 · **Commits**: 1942
+- **Releases**: 93 · **Merged PRs**: 972 · **Open PRs**: 25 · **Closed issues**: 338 · **Open issues**: 204 · **Commits**: 1945
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 2 | 150 | 18 | 77 | 131 | 168 |
-| last60d | 2026-10-11 | 2 | 196 | 19 | 82 | 143 | 226 |
-| 90d | 2026-09-11 | 2 | 272 | 20 | 96 | 146 | 302 |
-| last180d | 2026-06-13 | 5 | 505 | 20 | 155 | 164 | 591 |
-| 360d | 2025-12-15 | 15 | 681 | 22 | 232 | 186 | 1204 |
-| last720d | 2024-12-20 | 16 | 686 | 22 | 235 | 186 | 1283 |
+| 30d | 2026-11-11 | 2 | 152 | 21 | 78 | 141 | 171 |
+| last60d | 2026-10-12 | 2 | 198 | 22 | 83 | 153 | 229 |
+| 90d | 2026-09-12 | 2 | 264 | 23 | 96 | 156 | 305 |
+| last180d | 2026-06-14 | 5 | 507 | 23 | 156 | 174 | 594 |
+| 360d | 2025-12-16 | 15 | 683 | 25 | 233 | 196 | 1207 |
+| last720d | 2024-12-21 | 16 | 688 | 25 | 236 | 196 | 1286 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for sq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:45:35Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:23:24Z._
