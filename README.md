@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,588 · **Forks**: 82 · **Open issues**: 636 · **Contributors**: 44
+- **Stars**: 2,588 · **Forks**: 84 · **Open issues**: 639 · **Contributors**: 44
 
 ## Totals (cumulative)
 
-- **Releases**: 93 · **Merged PRs**: 1113 · **Open PRs**: 33 · **Closed issues**: 420 · **Open issues**: 216 · **Commits**: 2088
+- **Releases**: 93 · **Merged PRs**: 1114 · **Open PRs**: 37 · **Closed issues**: 420 · **Open issues**: 219 · **Commits**: 2090
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 2 | 263 | 29 | 154 | 149 | 291 |
-| last60d | 2026-10-20 | 2 | 326 | 30 | 162 | 164 | 357 |
-| 90d | 2026-09-20 | 2 | 373 | 31 | 165 | 166 | 414 |
-| last180d | 2026-06-22 | 4 | 575 | 31 | 222 | 181 | 658 |
-| 360d | 2025-12-24 | 15 | 823 | 33 | 315 | 208 | 1320 |
-| last720d | 2024-12-29 | 16 | 829 | 33 | 318 | 208 | 1429 |
+| 30d | 2026-11-20 | 2 | 264 | 33 | 154 | 152 | 282 |
+| last60d | 2026-10-21 | 2 | 323 | 33 | 160 | 157 | 347 |
+| 90d | 2026-09-21 | 2 | 374 | 35 | 165 | 169 | 402 |
+| last180d | 2026-06-23 | 4 | 571 | 35 | 220 | 184 | 634 |
+| 360d | 2025-12-25 | 15 | 822 | 37 | 315 | 211 | 1300 |
+| last720d | 2024-12-30 | 16 | 830 | 37 | 318 | 211 | 1431 |
 
 ## Release assets
 
@@ -93,4 +93,4 @@ Install metadata for sq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:35:16Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:30:56Z._
