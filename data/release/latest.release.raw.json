@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1310,
       "digest": "sha256:cec0daa0cdb82d2a4cf611c05c294ae19233a90a994acc5cf80c06b6de9edbe4",
-      "download_count": 22,
+      "download_count": 29,
       "created_at": "2026-12-22T18:44:23Z",
       "updated_at": "2026-12-22T18:44:23Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/checksums.txt"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9363,
       "digest": "sha256:b53349e2a34d22799e77c60ef25fdcb89490f1cfa06d906726ba785af0ed0e7d",
-      "download_count": 19,
+      "download_count": 24,
       "created_at": "2026-12-22T18:44:25Z",
       "updated_at": "2026-12-22T18:44:25Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/install.sh"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 52302482,
       "digest": "sha256:8184f3938e47cee295f24595046778e51ae9b50c58529145e37cb274a70e4c34",
-      "download_count": 26,
+      "download_count": 57,
       "created_at": "2026-12-22T18:44:04Z",
       "updated_at": "2026-12-22T18:44:06Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq-0.58.2-linux-amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 47753381,
       "digest": "sha256:7d65497913381a0de9cc47e2288fded4f13a0e1994df412667c94f162dc86cfc",
-      "download_count": 9,
+      "download_count": 11,
       "created_at": "2026-12-22T18:43:47Z",
       "updated_at": "2026-12-22T18:44:11Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq-0.58.2-linux-arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 48609160,
       "digest": "sha256:9ab9b82339309686055f9cd0138171ec73ac2c216ef12d451bf78fc0d5cf51ee",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-22T18:43:46Z",
       "updated_at": "2026-12-22T18:44:04Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq-0.58.2-macos-amd64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 45696888,
       "digest": "sha256:cd24975ce8f5151b391d30b877e758626c414ecb5753506af1283846b289788d",
-      "download_count": 4,
+      "download_count": 9,
       "created_at": "2026-12-22T18:43:46Z",
       "updated_at": "2026-12-22T18:44:03Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq-0.58.2-macos-arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 49875670,
       "digest": "sha256:b9a0095b33831af524664d216091cdf4d4479424bfc3cefae478eb47ca367d82",
-      "download_count": 27,
+      "download_count": 61,
       "created_at": "2026-12-22T18:43:46Z",
       "updated_at": "2026-12-22T18:44:11Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq-0.58.2-windows-amd64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 54205443,
       "digest": "sha256:255bdaff180d40c6e3bb46507920c256f98d35e8aaf62087fae28d6594a6d00f",
-      "download_count": 3,
+      "download_count": 7,
       "created_at": "2026-12-22T18:44:07Z",
       "updated_at": "2026-12-22T18:44:11Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq_0.58.2_linux_amd64.apk"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 52252260,
       "digest": "sha256:694ebe6e921dd9af668fe810b319a7051efac3ad55e8ef3ba4a3f3a29d5f6c7f",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-22T18:44:23Z",
       "updated_at": "2026-12-22T18:44:26Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq_0.58.2_linux_amd64.deb"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 47824997,
       "digest": "sha256:273eca478653b17c3063a04cd0d0cfccaf6d3c03343e5b232f7df8fa47fefec2",
-      "download_count": 2,
+      "download_count": 8,
       "created_at": "2026-12-22T18:44:16Z",
       "updated_at": "2026-12-22T18:44:22Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq_0.58.2_linux_amd64.pkg.tar.zst"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 49219926,
       "digest": "sha256:a1b47b1487bd5b4d5c5fe74d00d2ee45c5e9a298fae7a4a4d2415b3ee7f50f78",
-      "download_count": 2,
+      "download_count": 7,
       "created_at": "2026-12-22T18:44:04Z",
       "updated_at": "2026-12-22T18:44:07Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq_0.58.2_linux_arm64.apk"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 47723316,
       "digest": "sha256:68f294107ad3571211bf3dc0101cd430f650acb85ed0d1a28d7d4d0dd166b354",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-22T18:44:22Z",
       "updated_at": "2026-12-22T18:44:27Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq_0.58.2_linux_arm64.deb"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 43364056,
       "digest": "sha256:e914d18c0689ed30bcaa00cd3649692c5c963aeea30eba9da4d9b7b659398d51",
-      "download_count": 11,
+      "download_count": 28,
       "created_at": "2026-12-22T18:44:16Z",
       "updated_at": "2026-12-22T18:44:22Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq_0.58.2_linux_arm64.pkg.tar.zst"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 48676543,
       "digest": "sha256:509f2058d05ebcbf77ad9323266457633ab757ff61a99db86217eaf8ce61d2a1",
-      "download_count": 2,
+      "download_count": 6,
       "created_at": "2026-12-22T18:44:08Z",
       "updated_at": "2026-12-22T18:44:31Z",
       "browser_download_url": "https://github.com/neilotoole/sq/releases/download/v0.58.2/sq_0.58.2_linux_arm64.rpm"
