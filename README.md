@@ -14,15 +14,15 @@ x install sq
 
 ## Code insight
 
-Total: **2,253,952** lines of code across **1672** files in the top 5 languages.
+Total: **2,279,466** lines of code across **1786** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 1,370,341 | 0 | 1 | 53 |
+| Json | 1,371,680 | 0 | 1 | 53 |
 | Sql | 511,714 | 548 | 328 | 24 |
-| Go | 342,100 | 63,616 | 48,852 | 1458 |
-| Yaml | 6,807 | 287 | 210 | 61 |
-| Sh | 6,155 | 1,454 | 830 | 76 |
+| Go | 367,266 | 66,660 | 51,150 | 1571 |
+| Yaml | 6,911 | 289 | 210 | 62 |
+| Sh | 6,157 | 1,454 | 830 | 76 |
 
 ## OpenSSF Scorecard
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.59.0` (2026-12-24)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 17
 
 ## Popularity
 
-- **Stars**: 2,593 · **Forks**: 106 · **Open issues**: 733 · **Contributors**: 65
+- **Stars**: 2,593 · **Forks**: 106 · **Open issues**: 759 · **Contributors**: 69
 
 ## Totals (cumulative)
 
-- **Releases**: 97 · **Merged PRs**: 1348 · **Open PRs**: 32 · **Closed issues**: 576 · **Open issues**: 157 · **Commits**: 2392
+- **Releases**: 97 · **Merged PRs**: 1419 · **Open PRs**: 27 · **Closed issues**: 591 · **Open issues**: 168 · **Commits**: 2464
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 6 | 492 | 29 | 289 | 111 | 527 |
-| last60d | 2026-10-29 | 6 | 546 | 29 | 296 | 115 | 631 |
-| 90d | 2026-09-29 | 6 | 593 | 30 | 307 | 120 | 688 |
-| last180d | 2026-07-01 | 7 | 754 | 31 | 333 | 125 | 896 |
-| 360d | 2026-01-02 | 17 | 1049 | 32 | 467 | 151 | 1596 |
-| last720d | 2025-01-07 | 20 | 1062 | 32 | 472 | 151 | 1732 |
+| 30d | 2026-11-29 | 6 | 553 | 24 | 296 | 121 | 599 |
+| last60d | 2026-10-30 | 6 | 617 | 24 | 310 | 127 | 703 |
+| 90d | 2026-09-30 | 6 | 664 | 25 | 321 | 132 | 760 |
+| last180d | 2026-07-02 | 7 | 824 | 26 | 347 | 137 | 968 |
+| 360d | 2026-01-03 | 17 | 1120 | 27 | 481 | 163 | 1668 |
+| last720d | 2025-01-08 | 20 | 1133 | 27 | 486 | 163 | 1804 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for sq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:11:22Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:33:01Z._
