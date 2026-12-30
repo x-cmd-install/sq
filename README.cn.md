@@ -14,15 +14,15 @@ x install sq
 
 ## 代码洞察
 
-合计: **2,279,466** 行代码（覆盖前 5 种语言、共 **1786** 个文件）。
+合计: **2,291,127** 行代码（覆盖前 5 种语言、共 **1827** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Json | 1,371,680 | 0 | 1 | 53 |
+| Json | 1,371,681 | 0 | 1 | 53 |
 | Sql | 511,714 | 548 | 328 | 24 |
-| Go | 367,266 | 66,660 | 51,150 | 1571 |
+| Go | 377,627 | 67,952 | 52,282 | 1609 |
 | Yaml | 6,911 | 289 | 210 | 62 |
-| Sh | 6,157 | 1,454 | 830 | 76 |
+| Sh | 6,631 | 1,560 | 890 | 79 |
 
 ## OpenSSF Scorecard 评分
 
@@ -42,50 +42,50 @@ x install sq
 
 ## 发布
 
-- **最新版本**: `v0.59.0` (2026-12-24)
-- **最近提交**: 2026-12-29
+- **最新版本**: `v0.60.1` (2026-12-29)
+- **最近提交**: 2026-12-30
 - **Release 含资产**: 17 个
 
 ## 流行度
 
-- **Star**: 2,593 · **Fork**: 106 · **开放 issue**: 759 · **贡献者**: 69
+- **Star**: 2,595 · **Fork**: 108 · **开放 issue**: 764 · **贡献者**: 69
 
 ## 累计统计
 
-- **发布数**: 97 · **已合并 PR**: 1419 · **开放 PR**: 27 · **已关闭 issue**: 591 · **开放 issue**: 168 · **提交数**: 2464
+- **发布数**: 99 · **已合并 PR**: 1461 · **开放 PR**: 25 · **已关闭 issue**: 602 · **开放 issue**: 162 · **提交数**: 2512
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 6 | 553 | 24 | 296 | 121 | 599 |
-| last60d | 2026-10-30 | 6 | 617 | 24 | 310 | 127 | 703 |
-| 90d | 2026-09-30 | 6 | 664 | 25 | 321 | 132 | 760 |
-| last180d | 2026-07-02 | 7 | 824 | 26 | 347 | 137 | 968 |
-| 360d | 2026-01-03 | 17 | 1120 | 27 | 481 | 163 | 1668 |
-| last720d | 2025-01-08 | 20 | 1133 | 27 | 486 | 163 | 1804 |
+| 30d | 2026-11-30 | 8 | 591 | 23 | 307 | 114 | 647 |
+| last60d | 2026-10-31 | 8 | 649 | 23 | 321 | 121 | 751 |
+| 90d | 2026-10-01 | 8 | 706 | 24 | 332 | 126 | 808 |
+| last180d | 2026-07-03 | 9 | 866 | 24 | 358 | 131 | 1016 |
+| 360d | 2026-01-04 | 19 | 1162 | 25 | 492 | 157 | 1716 |
+| last720d | 2025-01-09 | 22 | 1175 | 25 | 497 | 157 | 1852 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/neilotoole/sq/releases/download/v0.59.0/checksums.txt) | 1.3 KiB | `other` |
-| [checksums.txt.sigstore.json](https://github.com/neilotoole/sq/releases/download/v0.59.0/checksums.txt.sigstore.json) | 9.6 KiB | `other` |
-| [install.sh](https://github.com/neilotoole/sq/releases/download/v0.59.0/install.sh) | 9.1 KiB | `other` |
-| [sq-0.59.0-linux-amd64.tar.gz](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq-0.59.0-linux-amd64.tar.gz) | 50.6 MiB | `native/linux/x64` |
-| [sq-0.59.0-linux-arm64.tar.gz](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq-0.59.0-linux-arm64.tar.gz) | 46.2 MiB | `native/linux/arm64` |
-| [sq-0.59.0-macos-amd64.tar.gz](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq-0.59.0-macos-amd64.tar.gz) | 47.1 MiB | `native/darwin/x64` |
-| [sq-0.59.0-macos-arm64.tar.gz](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq-0.59.0-macos-arm64.tar.gz) | 44.2 MiB | `native/darwin/arm64` |
-| [sq-0.59.0-windows-amd64.zip](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq-0.59.0-windows-amd64.zip) | 48.3 MiB | `native/win/x64` |
-| [sq-jsonschema.tar](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq-jsonschema.tar) | 282.5 KiB | `other` |
-| [sq_0.59.0_linux_amd64.apk](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq_0.59.0_linux_amd64.apk) | 52.5 MiB | `native/linux/x64` |
-| [sq_0.59.0_linux_amd64.deb](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq_0.59.0_linux_amd64.deb) | 50.6 MiB | `native/linux/x64` |
-| [sq_0.59.0_linux_amd64.pkg.tar.zst](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq_0.59.0_linux_amd64.pkg.tar.zst) | 46.5 MiB | `native/linux/x64` |
-| [sq_0.59.0_linux_amd64.rpm](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq_0.59.0_linux_amd64.rpm) | 51.8 MiB | `native/linux/x64` |
-| [sq_0.59.0_linux_arm64.apk](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq_0.59.0_linux_arm64.apk) | 47.6 MiB | `native/linux/arm64` |
-| [sq_0.59.0_linux_arm64.deb](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq_0.59.0_linux_arm64.deb) | 46.2 MiB | `native/linux/arm64` |
-| [sq_0.59.0_linux_arm64.pkg.tar.zst](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq_0.59.0_linux_arm64.pkg.tar.zst) | 42.0 MiB | `native/linux/arm64` |
-| [sq_0.59.0_linux_arm64.rpm](https://github.com/neilotoole/sq/releases/download/v0.59.0/sq_0.59.0_linux_arm64.rpm) | 47.1 MiB | `native/linux/arm64` |
+| [checksums.txt](https://github.com/neilotoole/sq/releases/download/v0.60.1/checksums.txt) | 1.3 KiB | `other` |
+| [checksums.txt.sigstore.json](https://github.com/neilotoole/sq/releases/download/v0.60.1/checksums.txt.sigstore.json) | 9.4 KiB | `other` |
+| [install.sh](https://github.com/neilotoole/sq/releases/download/v0.60.1/install.sh) | 10.4 KiB | `other` |
+| [sq-0.60.1-linux-amd64.tar.gz](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq-0.60.1-linux-amd64.tar.gz) | 54.0 MiB | `native/linux/x64` |
+| [sq-0.60.1-linux-arm64.tar.gz](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq-0.60.1-linux-arm64.tar.gz) | 49.4 MiB | `native/linux/arm64` |
+| [sq-0.60.1-macos-amd64.tar.gz](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq-0.60.1-macos-amd64.tar.gz) | 50.5 MiB | `native/darwin/x64` |
+| [sq-0.60.1-macos-arm64.tar.gz](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq-0.60.1-macos-arm64.tar.gz) | 47.5 MiB | `native/darwin/arm64` |
+| [sq-0.60.1-windows-amd64.zip](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq-0.60.1-windows-amd64.zip) | 51.8 MiB | `native/win/x64` |
+| [sq-jsonschema.tar](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq-jsonschema.tar) | 291.0 KiB | `other` |
+| [sq_0.60.1_linux_amd64.apk](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq_0.60.1_linux_amd64.apk) | 56.0 MiB | `native/linux/x64` |
+| [sq_0.60.1_linux_amd64.deb](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq_0.60.1_linux_amd64.deb) | 54.0 MiB | `native/linux/x64` |
+| [sq_0.60.1_linux_amd64.pkg.tar.zst](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq_0.60.1_linux_amd64.pkg.tar.zst) | 49.7 MiB | `native/linux/x64` |
+| [sq_0.60.1_linux_amd64.rpm](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq_0.60.1_linux_amd64.rpm) | 55.4 MiB | `native/linux/x64` |
+| [sq_0.60.1_linux_arm64.apk](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq_0.60.1_linux_arm64.apk) | 50.9 MiB | `native/linux/arm64` |
+| [sq_0.60.1_linux_arm64.deb](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq_0.60.1_linux_arm64.deb) | 49.3 MiB | `native/linux/arm64` |
+| [sq_0.60.1_linux_arm64.pkg.tar.zst](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq_0.60.1_linux_arm64.pkg.tar.zst) | 45.1 MiB | `native/linux/arm64` |
+| [sq_0.60.1_linux_arm64.rpm](https://github.com/neilotoole/sq/releases/download/v0.60.1/sq_0.60.1_linux_arm64.rpm) | 50.3 MiB | `native/linux/arm64` |
 
 ## 改进这些数据
 
@@ -96,4 +96,4 @@ sq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T07:33:03Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T06:58:50Z._
