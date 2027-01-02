@@ -2,133 +2,133 @@ about:
   description: "sq data wrangler"
   license: MIT
   homepage: https://sq.io
-  head: 213243f
+  head: 772bd0f
   archived: false
-  latestVersion: "v0.61.0"
-  latestRelease: "v0.61.0"
+  latestVersion: "v0.62.0"
+  latestRelease: "v0.62.0"
   latestPrerelease: "v0.22.4-dev"
-  collectedAt: 2027-01-01T07:25:59Z
+  collectedAt: 2027-01-02T07:10:52Z
 timeline:
   created: 2016-02-16
-  lastCommit: 2027-01-01
-  lastVersion: 2026-12-30
-  lastRelease: 2026-12-30
+  lastCommit: 2027-01-02
+  lastVersion: 2027-01-02
+  lastRelease: 2027-01-02
   lastPrerelease: 2022-12-31
 popularity:
   star: 2595
   watcher: 10
-  fork: 109
-  release: 100
-  contributor: 72
-  pullRequest: 1814
-  issue: 767
+  fork: 110
+  release: 101
+  contributor: 73
+  pullRequest: 1852
+  issue: 769
 language:
-  Go: 16055994
-  HTML: 3545491
-  Shell: 379997
-  SCSS: 103798
-  JavaScript: 61772
+  Go: 16289772
+  HTML: 3545606
+  Shell: 410045
+  SCSS: 104687
+  JavaScript: 62394
   ANTLR: 59711
   CSS: 50248
-  Makefile: 40733
-  Dockerfile: 6660
+  Makefile: 42336
+  Dockerfile: 6661
   TypeScript: 5365
   jq: 3899
-totalBytes: 20313668
+totalBytes: 20580724
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 9
-    mergedPR: 609
-    openPR: 20
-    closedIssue: 300
-    openIssue: 106
-    commit: 692
+    mergedPR: 631
+    openPR: 28
+    closedIssue: 295
+    openIssue: 104
+    commit: 722
   last60d:
-    since: 2026-11-02
-    release: 9
-    mergedPR: 692
-    openPR: 20
-    closedIssue: 329
-    openIssue: 116
-    commit: 796
-  last90d:
-    since: 2026-10-03
-    release: 9
-    mergedPR: 739
-    openPR: 21
-    closedIssue: 340
-    openIssue: 121
-    commit: 853
-  last180d:
-    since: 2026-07-05
+    since: 2026-11-03
     release: 10
-    mergedPR: 903
-    openPR: 21
-    closedIssue: 367
-    openIssue: 125
-    commit: 1061
+    mergedPR: 721
+    openPR: 28
+    closedIssue: 332
+    openIssue: 115
+    commit: 826
+  last90d:
+    since: 2026-10-04
+    release: 10
+    mergedPR: 768
+    openPR: 29
+    closedIssue: 343
+    openIssue: 120
+    commit: 883
+  last180d:
+    since: 2026-07-06
+    release: 11
+    mergedPR: 932
+    openPR: 29
+    closedIssue: 370
+    openIssue: 124
+    commit: 1091
   last360d:
-    since: 2026-01-06
-    release: 20
-    mergedPR: 1205
-    openPR: 22
-    closedIssue: 501
-    openIssue: 151
-    commit: 1761
+    since: 2026-01-07
+    release: 21
+    mergedPR: 1234
+    openPR: 30
+    closedIssue: 504
+    openIssue: 150
+    commit: 1791
   last720d:
-    since: 2025-01-11
-    release: 23
-    mergedPR: 1218
-    openPR: 22
-    closedIssue: 506
-    openIssue: 151
-    commit: 1897
+    since: 2025-01-12
+    release: 24
+    mergedPR: 1247
+    openPR: 30
+    closedIssue: 509
+    openIssue: 150
+    commit: 1927
 total:
-  release: 100
-  mergedPR: 1504
-  openPR: 22
-  closedIssue: 611
-  openIssue: 156
-  commit: 2557
+  release: 101
+  mergedPR: 1533
+  openPR: 30
+  closedIssue: 614
+  openIssue: 155
+  commit: 2587
 ---
 path: /home/runner/.x-repo/github.com/neilotoole/sq
-collectedAt: 2027-01-01T07:26:13Z
+collectedAt: 2027-01-02T07:11:06Z
 loc:
   Json:
-    code: 1371966
+    code: 1372163
     comments: 0
     blanks: 1
-    files: 53
+    files: 55
   Sql:
     code: 511714
     comments: 548
     blanks: 328
     files: 24
   Go:
-    code: 387591
-    comments: 69524
-    blanks: 53369
-    files: 1631
+    code: 392481
+    comments: 70272
+    blanks: 53906
+    files: 1661
+  Sh:
+    code: 7284
+    comments: 1691
+    blanks: 953
+    files: 83
   Yaml:
     code: 6876
     comments: 289
     blanks: 210
     files: 62
-  Sh:
-    code: 6656
-    comments: 1565
-    blanks: 891
-    files: 79
   Html:
-    code: 3748
+    code: 3750
     comments: 56
-    blanks: 127
+    blanks: 128
     files: 75
   Sass:
-    code: 3323
-    comments: 463
-    blanks: 719
+    code: 3366
+    comments: 466
+    blanks: 730
     files: 26
   Css:
     code: 2503
@@ -141,10 +141,10 @@ loc:
     blanks: 211
     files: 8
   JavaScript:
-    code: 1364
-    comments: 246
-    blanks: 190
-    files: 33
+    code: 1375
+    comments: 249
+    blanks: 191
+    files: 34
   Xml:
     code: 1075
     comments: 0
@@ -161,9 +161,9 @@ loc:
     blanks: 87
     files: 2
   Makefile:
-    code: 400
-    comments: 123
-    blanks: 69
+    code: 422
+    comments: 133
+    blanks: 71
     files: 2
   Cython:
     code: 340
@@ -192,19 +192,19 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 22661
-    blanks: 7079
-    files: 188
+    comments: 22915
+    blanks: 7140
+    files: 189
   Text:
     code: 0
-    comments: 23102
-    blanks: 7942
+    comments: 23103
+    blanks: 7944
     files: 182
 total:
-  code: 2307995
-  comments: 120280
-  blanks: 71838
-  files: 2398
+  code: 2313818
+  comments: 121433
+  blanks: 72521
+  files: 2436
 ---
 date: "2026-11-30"
 repo:
@@ -393,4 +393,4 @@ checks:
       - 'Info:   0 out of   4 containerImage dependencies pinned'
       - 'Info:   0 out of   1 downloadThenRun dependencies pinned'
 ---
-{"id":503618778,"author":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAxZo5M4eBJza","tag_name":"v0.61.0","target_commitish":"master","name":"v0.61.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-30T07:40:50Z","updated_at":"2026-12-30T08:15:16Z","published_at":"2026-12-30T08:15:16Z","assets":[{"id":970365049,"node_id":"RA_kwDOAxZo5M451ph5","name":"checksums.txt","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":1310,"digest":"sha256:cfb47c8319c97f50af3327ab0e6e392b2bd5e960e1140cab0748a7d2a6f428b6","download_count":40,"created_at":"2026-12-30T08:15:02Z","updated_at":"2026-12-30T08:15:03Z"},{"id":970365119,"node_id":"RA_kwDOAxZo5M451pi_","name":"checksums.txt.sigstore.json","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":9992,"digest":"sha256:5d7394b211840d1e98778eafa97a8772520ecff14e039edf13d547275ee403fc","download_count":5,"created_at":"2026-12-30T08:15:03Z","updated_at":"2026-12-30T08:15:03Z"},{"id":970365127,"node_id":"RA_kwDOAxZo5M451pjH","name":"install.sh","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-shellscript","state":"uploaded","size":10625,"digest":"sha256:5f733f5fbc9c19c0a11dcf789afbd4b4f716d588d12435ae715a4b1a878b87cd","download_count":46,"created_at":"2026-12-30T08:15:03Z","updated_at":"2026-12-30T08:15:04Z"},{"id":970363462,"node_id":"RA_kwDOAxZo5M451pJG","name":"sq-0.61.0-linux-amd64.tar.gz","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":56738249,"digest":"sha256:d4d0787d4d27fc1edef1c300ddc6c112545aa42b4ca41056e588a1ec8d9680e6","download_count":69,"created_at":"2026-12-30T08:14:36Z","updated_at":"2026-12-30T08:14:40Z"},{"id":970363465,"node_id":"RA_kwDOAxZo5M451pJJ","name":"sq-0.61.0-linux-arm64.tar.gz","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":51835620,"digest":"sha256:20c9781041b03f3f541f6b16a204fd1c122925bfea8b915d32b9aaa4f995945d","download_count":12,"created_at":"2026-12-30T08:14:36Z","updated_at":"2026-12-30T08:14:44Z"},{"id":970363479,"node_id":"RA_kwDOAxZo5M451pJX","name":"sq-0.61.0-macos-amd64.tar.gz","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":54283389,"digest":"sha256:0ea94fd5139cf89625a3eefda163edf9e43af1abdec24699fe831cd71b6620f5","download_count":6,"created_at":"2026-12-30T08:14:37Z","updated_at":"2026-12-30T08:14:55Z"},{"id":970363798,"node_id":"RA_kwDOAxZo5M451pOW","name":"sq-0.61.0-macos-arm64.tar.gz","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":49862224,"digest":"sha256:762e4a156fae280d4035f7c739308ea377a2dc6c0a4952f51e21a90b73134a2e","download_count":10,"created_at":"2026-12-30T08:14:41Z","updated_at":"2026-12-30T08:14:59Z"},{"id":970363461,"node_id":"RA_kwDOAxZo5M451pJF","name":"sq-0.61.0-windows-amd64.zip","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":54406050,"digest":"sha256:ee8f810ab933b6bd9a57f342872d2edb2b428513fc11d55a7720b7396aec1557","download_count":103,"created_at":"2026-12-30T08:14:36Z","updated_at":"2026-12-30T08:14:40Z"},{"id":970365198,"node_id":"RA_kwDOAxZo5M451pkO","name":"sq-jsonschema.tar","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-tar","state":"uploaded","size":297984,"digest":"sha256:c7267dd4f19cf147aa3941460caa02169f90a3f85e2924436279a7ae866e738e","download_count":2,"created_at":"2026-12-30T08:15:04Z","updated_at":"2026-12-30T08:15:05Z"},{"id":970363843,"node_id":"RA_kwDOAxZo5M451pPD","name":"sq_0.61.0_linux_amd64.apk","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/vnd.android.package-archive","state":"uploaded","size":58878685,"digest":"sha256:75859e18d301f6cc4404c1fce9c8aa74e7db96d57c3b39200731122ff74f896f","download_count":12,"created_at":"2026-12-30T08:14:42Z","updated_at":"2026-12-30T08:14:44Z"},{"id":970364905,"node_id":"RA_kwDOAxZo5M451pfp","name":"sq_0.61.0_linux_amd64.deb","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/vnd.debian.binary-package","state":"uploaded","size":56692578,"digest":"sha256:31170496ca550f66a83b3f67fd51d4b7bbcbefbe126edebacf02e3bff259910b","download_count":60,"created_at":"2026-12-30T08:15:00Z","updated_at":"2026-12-30T08:15:03Z"},{"id":970364439,"node_id":"RA_kwDOAxZo5M451pYX","name":"sq_0.61.0_linux_amd64.pkg.tar.zst","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zstd","state":"uploaded","size":52226038,"digest":"sha256:b6e2376b265c994c7f0bdc8cb8d5d2b9bceed265c16762d712b802a06640f6f3","download_count":38,"created_at":"2026-12-30T08:14:52Z","updated_at":"2026-12-30T08:14:55Z"},{"id":970364221,"node_id":"RA_kwDOAxZo5M451pU9","name":"sq_0.61.0_linux_amd64.rpm","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":58155203,"digest":"sha256:e0f9cf5206664180f6793e14b6045789a389185d29425029ce38b73aa73ddb52","download_count":3,"created_at":"2026-12-30T08:14:48Z","updated_at":"2026-12-30T08:15:02Z"},{"id":970364001,"node_id":"RA_kwDOAxZo5M451pRh","name":"sq_0.61.0_linux_arm64.apk","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/vnd.android.package-archive","state":"uploaded","size":53504655,"digest":"sha256:970fb717872fa9cc5221f12de4e6411367e39767a9110dce1ac18c0d9487bcca","download_count":7,"created_at":"2026-12-30T08:14:44Z","updated_at":"2026-12-30T08:14:51Z"},{"id":970364680,"node_id":"RA_kwDOAxZo5M451pcI","name":"sq_0.61.0_linux_arm64.deb","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/vnd.debian.binary-package","state":"uploaded","size":51788524,"digest":"sha256:22f21a44972352273963878a233b894581db3cb36a52bd6df74a886151d572e7","download_count":44,"created_at":"2026-12-30T08:14:56Z","updated_at":"2026-12-30T08:15:15Z"},{"id":970364662,"node_id":"RA_kwDOAxZo5M451pb2","name":"sq_0.61.0_linux_arm64.pkg.tar.zst","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zstd","state":"uploaded","size":47321259,"digest":"sha256:9cd4996cc64d7ad8f3227a09732061cfdf6195753abd743bd59dd87043dab33d","download_count":37,"created_at":"2026-12-30T08:14:55Z","updated_at":"2026-12-30T08:15:13Z"},{"id":970364038,"node_id":"RA_kwDOAxZo5M451pSG","name":"sq_0.61.0_linux_arm64.rpm","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":52860874,"digest":"sha256:ff1baf48d3ca5bfb3d73995e2b0079ac3f015513fe12e94cc19a9497cf42755b","download_count":3,"created_at":"2026-12-30T08:14:45Z","updated_at":"2026-12-30T08:14:48Z"}],"body":"> [!IMPORTANT]\n> **Before upgrading**, review the breaking changes (☢️). If you're on `v0.59.0` or earlier, also review those in [`v0.60.0`](https://github.com/neilotoole/sq/releases/tag/v0.60.0).\n\n### Added\n\n- [#2543], [#2549]: **[Columns as conditions](https://sq.io/docs/query#boolean-values)**. Filter on a boolean column with `where(.active)`.\n- [#2481]: **[`sq sql --xlsx`](https://sq.io/docs/cmd/sql#results)**. If you run several queries at once, the results of each one now get their own worksheet.\n- [#2532]: **Signed macOS binaries**. macOS no longer blocks `sq` if you [download it](https://sq.io/docs/install/other#binaries) with a browser.\n- [#2200]: **[Release notices](https://sq.io/docs/cmd/version#notices)**. In a terminal, `sq` tells you about a new release, at most once a day. To turn this off, use `sq config set update.check false`. (🫡: [@drluckyspin](https://github.com/drluckyspin))\n\n### Changed\n\n- ☢️ [#2552]: **Boolean columns in files**. In CSV, Excel and some JSON files, filters such as `where(.active == true)` silently gave wrong results. They now work, but `.active == \"true\"` no longer matches.\n- ☢️ [#2557]: **[Joins](https://sq.io/docs/query/joins#join-conditions)** on a column with its table name, such as `join(.address, .address.address_id)`, matched nearly every pair of rows. They now compare the column in the two tables. To join on a boolean being true, use `.b.active == true`.\n- ☢️ [#2510], [#2514]: **[Source locations](https://sq.io/docs/source)**. The [keyring](https://sq.io/docs/secrets#keyring) now stores only the password, not the whole location. Existing sources still work. Output shows a placeholder such as `${env:PW}`, not `xxxxx`. [`sq add`](https://sq.io/docs/cmd/add) refuses an invalid location, even with `--skip-verify`.\n- ☢️ [#2527], [#2537], [#2548]: **[`sq diff`](https://sq.io/docs/diff)** is faster on large tables, and includes Postgres materialized views and foreign tables, and MariaDB system-versioned tables. [`--counts`](https://sq.io/docs/diff#compare-row-counts) now works by itself, and then fails if a count is unknown. Flags that compare nothing fail too.\n- ☢️ [#2533], [#2537]: **[`sq inspect`](https://sq.io/docs/inspect) output**. ClickHouse row counts, and some Postgres and MariaDB table types, have changed. See the [upgrade guide](https://sq.io/docs/inspect/changelog/#v0-61-0).\n- ☢️ [#2384]: **[ClickHouse outer joins](https://sq.io/docs/drivers/clickhouse#outer-joins)**. Columns of unmatched rows are now null, not a default such as `0`. To undo this, or if the ClickHouse user has `readonly = 1`, add `join_use_nulls=0` to the source's location.\n\n### Fixed\n\n- 🔒 [#2514]: **Passwords in errors**. An error no longer shows the password if you type a location in place of a name, as in `sq ping rqlite://alice:hunter2@db`.\n- [#2375]: **Ctrl-C during a write** to [Postgres](https://sq.io/docs/drivers/postgres) or [BigQuery](https://sq.io/docs/drivers/bigquery#interrupted-writes). `sq` could say `canceled` when the write was saved. It now checks first.\n- [#2542]: **[`having`](https://sq.io/docs/query#having)** with an aggregate's alias could give wrong results or an error.\n- [#2453]: **[Piped CSV and TSV](https://sq.io/docs/source/detect#driver-type)** with two columns is now detected, if it has at least three rows. (🫡: [@ump45nose](https://github.com/ump45nose))\n- **Databases**:\n  - [#1679], [#2380]: [SQL Server](https://sq.io/docs/drivers/sqlserver): selecting or comparing the result of a comparison or [`contains()`](https://sq.io/docs/query/functions#contains) was an error. (🫡: [@khoipn21](https://github.com/khoipn21))\n  - [#2537]: [Postgres](https://sq.io/docs/drivers/postgres#materialized-views): `sq inspect` failed on some materialized views.\n  - [#2541]: [MariaDB](https://sq.io/docs/drivers/mysql#mariadb): `sq sql` lost the results of a block such as `BEGIN NOT ATOMIC ... END`.\n  - [#2525], [#2556]: [BigQuery](https://sq.io/docs/drivers/bigquery): stalled connections, and inserts refused because of a rate limit.\n  - [#2526]: [rqlite](https://sq.io/docs/drivers/rqlite): `not authorized` errors with the next release, `v10.11.2`.\n\n[#1679]: https://github.com/neilotoole/sq/issues/1679\n[#2200]: https://github.com/neilotoole/sq/pull/2200\n[#2375]: https://github.com/neilotoole/sq/issues/2375\n[#2380]: https://github.com/neilotoole/sq/issues/2380\n[#2384]: https://github.com/neilotoole/sq/issues/2384\n[#2453]: https://github.com/neilotoole/sq/issues/2453\n[#2481]: https://github.com/neilotoole/sq/issues/2481\n[#2510]: https://github.com/neilotoole/sq/pull/2510\n[#2514]: https://github.com/neilotoole/sq/pull/2514\n[#2525]: https://github.com/neilotoole/sq/pull/2525\n[#2526]: https://github.com/neilotoole/sq/issues/2526\n[#2527]: https://github.com/neilotoole/sq/pull/2527\n[#2532]: https://github.com/neilotoole/sq/pull/2532\n[#2533]: https://github.com/neilotoole/sq/pull/2533\n[#2537]: https://github.com/neilotoole/sq/pull/2537\n[#2541]: https://github.com/neilotoole/sq/pull/2541\n[#2542]: https://github.com/neilotoole/sq/pull/2542\n[#2543]: https://github.com/neilotoole/sq/pull/2543\n[#2548]: https://github.com/neilotoole/sq/pull/2548\n[#2549]: https://github.com/neilotoole/sq/pull/2549\n[#2552]: https://github.com/neilotoole/sq/issues/2552\n[#2556]: https://github.com/neilotoole/sq/pull/2556\n[#2557]: https://github.com/neilotoole/sq/pull/2557\n\n"}
+{"id":507340503,"author":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOAxZo5M4ePWbX","tag_name":"v0.62.0","target_commitish":"master","name":"v0.62.0","draft":false,"immutable":false,"prerelease":false,"created_at":"2027-01-02T06:39:48Z","updated_at":"2027-01-02T07:06:47Z","published_at":"2027-01-02T07:06:47Z","assets":[{"id":988210467,"node_id":"RA_kwDOAxZo5M465uUj","name":"checksums.txt","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"text/plain; charset=utf-8","state":"uploaded","size":1310,"digest":"sha256:09a20e80ca16fa5ffdb339c94e0bfede66b9af3e371a9c3227cc4e44f1d74936","download_count":0,"created_at":"2027-01-02T07:06:38Z","updated_at":"2027-01-02T07:06:38Z"},{"id":988210505,"node_id":"RA_kwDOAxZo5M465uVJ","name":"checksums.txt.sigstore.json","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/json","state":"uploaded","size":9744,"digest":"sha256:49847da92328ee7c744c73b4bbbf01c9899f55b5dd6c849fd321826ad5300ac6","download_count":0,"created_at":"2027-01-02T07:06:39Z","updated_at":"2027-01-02T07:06:39Z"},{"id":988210522,"node_id":"RA_kwDOAxZo5M465uVa","name":"install.sh","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-shellscript","state":"uploaded","size":13902,"digest":"sha256:52ab8570960d33fd86054bee0d8f950d0e274e54d206a2278c634916f0b0abe9","download_count":0,"created_at":"2027-01-02T07:06:39Z","updated_at":"2027-01-02T07:06:40Z"},{"id":988209196,"node_id":"RA_kwDOAxZo5M465uAs","name":"sq-0.62.0-linux-amd64.tar.gz","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":61955787,"digest":"sha256:338afa1a40d7d661af46e15120283a11aa7653a2cb9b292857946bfe0fce8ac8","download_count":0,"created_at":"2027-01-02T07:06:18Z","updated_at":"2027-01-02T07:06:21Z"},{"id":988209197,"node_id":"RA_kwDOAxZo5M465uAt","name":"sq-0.62.0-linux-arm64.tar.gz","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":56366364,"digest":"sha256:b78ce2bf78482feeacb46fea543466f5101f7d92fac45e50f095a48371830d0c","download_count":0,"created_at":"2027-01-02T07:06:18Z","updated_at":"2027-01-02T07:06:31Z"},{"id":988209192,"node_id":"RA_kwDOAxZo5M465uAo","name":"sq-0.62.0-macos-amd64.tar.gz","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":59605958,"digest":"sha256:9b31eb41311a15487aff76df626184df3b4d8a031cfaf1e29f5354b81e6abc2b","download_count":0,"created_at":"2027-01-02T07:06:18Z","updated_at":"2027-01-02T07:06:23Z"},{"id":988209198,"node_id":"RA_kwDOAxZo5M465uAu","name":"sq-0.62.0-macos-arm64.tar.gz","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/gzip","state":"uploaded","size":54493107,"digest":"sha256:58fe2e2a12d34006fcc64e3885680a1f5da31b931c60b17d3db55056bf1082cf","download_count":0,"created_at":"2027-01-02T07:06:18Z","updated_at":"2027-01-02T07:06:21Z"},{"id":988209415,"node_id":"RA_kwDOAxZo5M465uEH","name":"sq-0.62.0-windows-amd64.zip","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":59686823,"digest":"sha256:d976e3f91d5a43482ac5c8e9d19a0bb18ef5b92f5ac1e0e4599b2b7c90edd31a","download_count":0,"created_at":"2027-01-02T07:06:21Z","updated_at":"2027-01-02T07:06:25Z"},{"id":988210541,"node_id":"RA_kwDOAxZo5M465uVt","name":"sq-jsonschema.tar","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-tar","state":"uploaded","size":303616,"digest":"sha256:fa7b51927ee0476e02e5bc4c6d2791a88e4a5772456a81f65c6fd7ea9ad5f728","download_count":0,"created_at":"2027-01-02T07:06:40Z","updated_at":"2027-01-02T07:06:41Z"},{"id":988209531,"node_id":"RA_kwDOAxZo5M465uF7","name":"sq_0.62.0_linux_amd64.apk","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/vnd.android.package-archive","state":"uploaded","size":64177685,"digest":"sha256:4178f6c6f48d01643a9a52960dec54eb5df22877f89eac9b467f5d0a7fc8d3c8","download_count":0,"created_at":"2027-01-02T07:06:24Z","updated_at":"2027-01-02T07:06:37Z"},{"id":988210445,"node_id":"RA_kwDOAxZo5M465uUN","name":"sq_0.62.0_linux_amd64.deb","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/vnd.debian.binary-package","state":"uploaded","size":61905944,"digest":"sha256:10cca1110cb918f05585b28286ec268f477d8e4b35e830ce468e495582afa6db","download_count":0,"created_at":"2027-01-02T07:06:38Z","updated_at":"2027-01-02T07:06:40Z"},{"id":988210007,"node_id":"RA_kwDOAxZo5M465uNX","name":"sq_0.62.0_linux_amd64.pkg.tar.zst","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zstd","state":"uploaded","size":57310799,"digest":"sha256:73ed2bdcd3e552158ead81933e75a42a4fd3610c90330fc5939f4acd50f5543b","download_count":0,"created_at":"2027-01-02T07:06:32Z","updated_at":"2027-01-02T07:06:35Z"},{"id":988209648,"node_id":"RA_kwDOAxZo5M465uHw","name":"sq_0.62.0_linux_amd64.rpm","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":63461886,"digest":"sha256:781887a86ab3e8c00f21630f42eb7725b8be141ab6dd12313a3d6504ee141874","download_count":0,"created_at":"2027-01-02T07:06:26Z","updated_at":"2027-01-02T07:06:37Z"},{"id":988209435,"node_id":"RA_kwDOAxZo5M465uEb","name":"sq_0.62.0_linux_arm64.apk","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/vnd.android.package-archive","state":"uploaded","size":58163479,"digest":"sha256:ba03da5e0485c2f6e02d3c2faff60cf05a57ba8cba3990286c8a01fc7caf9757","download_count":0,"created_at":"2027-01-02T07:06:22Z","updated_at":"2027-01-02T07:06:24Z"},{"id":988210270,"node_id":"RA_kwDOAxZo5M465uRe","name":"sq_0.62.0_linux_arm64.deb","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/vnd.debian.binary-package","state":"uploaded","size":56316294,"digest":"sha256:097f5c28e992170444fc89f3a9683e28b15bb57f61fb5bb01c292fd5caf1fd49","download_count":0,"created_at":"2027-01-02T07:06:35Z","updated_at":"2027-01-02T07:06:46Z"},{"id":988209712,"node_id":"RA_kwDOAxZo5M465uIw","name":"sq_0.62.0_linux_arm64.pkg.tar.zst","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zstd","state":"uploaded","size":51717567,"digest":"sha256:de379d5dc62ee4d7e6dfd06f03af58e21c6b8251132ab6516a0fdf4b39a747e8","download_count":0,"created_at":"2027-01-02T07:06:27Z","updated_at":"2027-01-02T07:06:39Z"},{"id":988209575,"node_id":"RA_kwDOAxZo5M465uGn","name":"sq_0.62.0_linux_arm64.rpm","label":"","uploader":{"login":"neilotoole","id":6013203,"node_id":"MDQ6VXNlcjYwMTMyMDM=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-rpm","state":"uploaded","size":57484416,"digest":"sha256:1c082b5a662e598566485681bc06f6a934699ea35c71fd26a372141155ff4c9b","download_count":0,"created_at":"2027-01-02T07:06:24Z","updated_at":"2027-01-02T07:06:27Z"}],"body":"Every command now starts faster, and [diagrams](https://sq.io/docs/inspect/diagrams) have a new look. In JSON output, a count that `sq` doesn't know is now `null`. The [JSON Schemas](https://sq.io/docs/jsonschema) have a new revision (`rev6`), which also adds [`sq tbl copy`](https://sq.io/docs/cmd/tbl-copy) and [`sq tbl truncate`](https://sq.io/docs/cmd/tbl-truncate).\n\n> [!IMPORTANT]\n> There were several `sq` releases over the holidays. **Before upgrading**, review the breaking changes (☢️) in each release since your installed version of `sq`. There have been some significant ones, especially from [`v0.57.0`](https://github.com/neilotoole/sq/releases/tag/v0.57.0) onwards, to queries, command output and other behavior.\n>\n> In particular, if you have a script that reads `sq`'s JSON output, check the changes to the [JSON Schemas](https://sq.io/docs/jsonschema#revisions-and-compatibility) and to [`sq inspect` output](https://sq.io/docs/inspect/changelog).\n\n### Changed\n\n- ☢️ [#2629], [#2634]: **Unknown counts are now `null`** in JSON and YAML output, not a `-1` sentinel as before (or, in some cases, `0`). This could affect `row_count` in [`sq inspect`](https://sq.io/docs/inspect) and `rows_affected` in [`sq sql`](https://sq.io/docs/cmd/sql#results). If your script looks for `-1`, look for `null` instead.\n- **[`sq inspect`](https://sq.io/docs/inspect)**. If you have a script that reads `sq inspect` output, see the [inspect changelog](https://sq.io/docs/inspect/changelog/#v0-62-0).\n  - ☢️ [#2490], [#2583], [#2604]: On Postgres, SQLite and rqlite, some views and tables that `sq` can't read or count are now listed, with a row count of `null`. (🫡: [@ump45nose](https://github.com/ump45nose))\n  - ☢️ [#1194], [#2582]: [SVG and PNG diagrams](https://sq.io/docs/inspect/diagrams#svg-and-png) have a new look, in color, and the SVG has a new structure.\n  - ☢️ [#2595], [#2599], [#2603]: Some `--dbprops` values have changed for SQLite, rqlite and files such as CSV. This also fixes some false differences in `sq diff`.\n  - [#2574]: Fixed a rare problem with Postgres tables that are dropped while the command runs.\n- [#1855]: **[`sq diff --data`](https://sq.io/docs/diff#--format)**. It's now easier to see which rows differ in formats such as `json` and `yaml`, where a row takes up several lines: each `@@` line also gives the row numbers, as in `rows 12-14`. (🫡: [@khoipn21](https://github.com/khoipn21))\n- [#2623]: **[Linux package repositories](https://sq.io/docs/install/other#repos)**. [`install.sh`](https://sq.io/docs/install) now sets up `apt` and `yum` to get `sq` from `pkg.sq.io` instead of `fury.io`. Existing installs keep working. To switch, run the install command again. If your network only allows approved hosts, allow `pkg.sq.io` first.\n- 👉 [#2569]: **Debian and Ubuntu**. In `v0.63.0`, the `.deb` package will be renamed from `sq` to `sqio`, because Debian and Ubuntu have [a different package called `sq`](https://sq.io/docs/install/other#sequoia), which can replace ours. The command will still be `sq`. If you download the `.deb` yourself, use the [install command](https://sq.io/docs/install) to avoid this now.\n\n### Fixed\n\n- [#1194]: **Startup**. Every command starts faster. Also fixed an occasional crash at startup on Windows.\n- [#2375], [#2607]: **Ctrl-C during a write**. On most databases, `sq` now tells you if the write may have been saved. Before, it could just say `canceled`.\n- **`sq tbl`**:\n  - [#2571]: [`sq tbl truncate`](https://sq.io/docs/cmd/tbl-truncate) of a SQL Server view deleted the rows of the view's table. It now refuses a view.\n  - [#2062], [#2317], [#2621]: [`sq tbl copy`](https://sq.io/docs/cmd/tbl-copy) and `sq tbl truncate` now support `--json` and `--jsonschema`. (🫡: [@ump45nose](https://github.com/ump45nose))\n- **[Output formats](https://sq.io/docs/output)**:\n  - ☢️ [#2606]: [`--xlsx`](https://sq.io/docs/output#xlsx) now gives an error if a value is too long for an Excel cell, instead of cutting it off.\n  - ☢️ [#2601], [#2611]: Special characters in [custom date and time formats](https://sq.io/docs/config#formatdatetime) are now escaped in JSON, XML, HTML and Markdown. If you escaped a JSON format by hand, as in `%Y \\\"%m\\\"`, remove the backslashes. (🫡: [@Zhfrn88](https://github.com/Zhfrn88))\n  - ☢️ [#2619]: When printing results, `sq` ignored [`format.time`](https://sq.io/docs/config#formattime) for time columns from some databases. It now uses it.\n  - [#2619], [#2622]: Fixed some invalid [YAML](https://sq.io/docs/output#yaml), and some text that could be read as a number.\n- **[`sq diff`](https://sq.io/docs/diff)**:\n  - [#2584], [#2586]: `--data` could show the wrong rows if a value had several lines.\n  - [#2590], [#2592]: A large diff could be cut off with no error, for example if the disk was full.\n- **[Sources](https://sq.io/docs/source)**:\n  - [#2594]: [`sq add`](https://sq.io/docs/cmd/add) of a large remote file could time out.\n  - [#1813]: While another `sq` process downloaded a remote file, reading other sources could stall. (🫡: [@AdrianoMMacedo](https://github.com/AdrianoMMacedo))\n  - [#2561], [#2600], [#2602], [#2609]: Various [location completion](https://sq.io/docs/cmd/add#location-completion) fixes, mostly for Bash. (🫡: [@KRISHNA-MANOHAR123](https://github.com/KRISHNA-MANOHAR123))\n  - [#2089]: [Placeholders](https://sq.io/docs/secrets#url-encoding) such as `${keyring:db}` were sometimes URL-encoded by mistake. (🫡: [@1RB](https://github.com/1RB))\n- **[Config](https://sq.io/docs/config)**:\n  - [#2622]: Some unusual option values, such as `? %H`, made the config file unreadable.\n  - [#2585]: [`sq config edit`](https://sq.io/docs/cmd/config-edit) no longer loses your changes if you make a mistake, and now reports misspelled options.\n- **Databases**:\n  - 🔒 [#2020], [#2615]: [Postgres](https://sq.io/docs/drivers/postgres): fixed a rare problem with passwords that contain both `?` and `=`, if you chose another catalog with [`--src.schema`](https://sq.io/docs/source#override-the-schema). (🫡: [@amdadulbari](https://github.com/amdadulbari))\n  - [#2580]: [SQL Server](https://sq.io/docs/drivers/sqlserver): `sq` could hang if the server didn't answer.\n  - [#2588]: [MySQL](https://sq.io/docs/drivers/mysql): `sq` crashed if the location had the parameter `strict`.\n  - [#2629]: MySQL and [MariaDB](https://sq.io/docs/drivers/mysql#mariadb): `sq inspect` mixed up tables whose names differ only in case, such as `Sales` and `sales`.\n  - [#2558], [#2572]: [DuckDB](https://sq.io/docs/drivers/duckdb): clearer errors for a `sum()` that's infinite or `NaN`. (🫡: [@1akashkalita](https://github.com/1akashkalita))\n- [#2613]: You can now opt in to **[release notices](https://sq.io/docs/cmd/version#notices)**, which tell you when there's a new version of `sq`. They're off by default.\n- [#2568]: **[`install.sh`](https://sq.io/docs/install)** on Alpine sometimes failed to find the latest version of `sq`.\n- [#1634], [#1783], [#2023]: **Tests and internals**. Various improvements.\n  - 🫡: [@devkartikrathi](https://github.com/devkartikrathi), [@loaff123](https://github.com/loaff123), [@mvanhorn](https://github.com/mvanhorn)\n\n[#1194]: https://github.com/neilotoole/sq/issues/1194\n[#1634]: https://github.com/neilotoole/sq/issues/1634\n[#1783]: https://github.com/neilotoole/sq/issues/1783\n[#1813]: https://github.com/neilotoole/sq/issues/1813\n[#1855]: https://github.com/neilotoole/sq/issues/1855\n[#2020]: https://github.com/neilotoole/sq/issues/2020\n[#2023]: https://github.com/neilotoole/sq/issues/2023\n[#2062]: https://github.com/neilotoole/sq/issues/2062\n[#2089]: https://github.com/neilotoole/sq/issues/2089\n[#2317]: https://github.com/neilotoole/sq/pull/2317\n[#2375]: https://github.com/neilotoole/sq/issues/2375\n[#2490]: https://github.com/neilotoole/sq/pull/2490\n[#2558]: https://github.com/neilotoole/sq/pull/2558\n[#2561]: https://github.com/neilotoole/sq/pull/2561\n[#2568]: https://github.com/neilotoole/sq/pull/2568\n[#2569]: https://github.com/neilotoole/sq/issues/2569\n[#2571]: https://github.com/neilotoole/sq/pull/2571\n[#2572]: https://github.com/neilotoole/sq/pull/2572\n[#2574]: https://github.com/neilotoole/sq/issues/2574\n[#2580]: https://github.com/neilotoole/sq/pull/2580\n[#2582]: https://github.com/neilotoole/sq/pull/2582\n[#2583]: https://github.com/neilotoole/sq/pull/2583\n[#2584]: https://github.com/neilotoole/sq/pull/2584\n[#2585]: https://github.com/neilotoole/sq/pull/2585\n[#2586]: https://github.com/neilotoole/sq/pull/2586\n[#2588]: https://github.com/neilotoole/sq/pull/2588\n[#2590]: https://github.com/neilotoole/sq/pull/2590\n[#2592]: https://github.com/neilotoole/sq/pull/2592\n[#2594]: https://github.com/neilotoole/sq/pull/2594\n[#2595]: https://github.com/neilotoole/sq/pull/2595\n[#2599]: https://github.com/neilotoole/sq/pull/2599\n[#2600]: https://github.com/neilotoole/sq/pull/2600\n[#2601]: https://github.com/neilotoole/sq/pull/2601\n[#2602]: https://github.com/neilotoole/sq/pull/2602\n[#2603]: https://github.com/neilotoole/sq/pull/2603\n[#2604]: https://github.com/neilotoole/sq/pull/2604\n[#2606]: https://github.com/neilotoole/sq/pull/2606\n[#2607]: https://github.com/neilotoole/sq/pull/2607\n[#2609]: https://github.com/neilotoole/sq/pull/2609\n[#2611]: https://github.com/neilotoole/sq/pull/2611\n[#2613]: https://github.com/neilotoole/sq/pull/2613\n[#2615]: https://github.com/neilotoole/sq/pull/2615\n[#2619]: https://github.com/neilotoole/sq/pull/2619\n[#2621]: https://github.com/neilotoole/sq/pull/2621\n[#2622]: https://github.com/neilotoole/sq/pull/2622\n[#2623]: https://github.com/neilotoole/sq/pull/2623\n[#2629]: https://github.com/neilotoole/sq/pull/2629\n[#2634]: https://github.com/neilotoole/sq/pull/2634\n\n"}
